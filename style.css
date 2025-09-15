@@ -1,0 +1,103 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #6b7280, #4b5563);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.calculator {
+    background-color: #1f2937;
+    padding: 20px;
+    padding-bottom: 40px; /* Added space at the bottom */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 420px;
+    position: relative;
+}
+.title {
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    opacity: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: fadeSlideIn 1.5s ease-out forwards;
+}
+@keyframes fadeSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 0.8;
+        transform: translateY(0);
+    }
+}
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    text-align: right;
+    margin-bottom: 15px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 8px;
+    background-color: #111827;
+    color: #ffffff;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+}
+button {
+    padding: 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #374151;
+    color: #ffffff;
+    transition: background-color 0.2s, transform 0.1s;
+}
+button:hover {
+    background-color: #4b5563;
+    transform: scale(1.05);
+}
+.operator {
+    background-color: #7c3aed;
+    color: white;
+}
+.operator:hover {
+    background-color: #6d28d9;
+}
+.function {
+    background-color: #0284c7;
+    color: white;
+}
+.function:hover {
+    background-color: #026ba4;
+}
+.equals {
+    background-color: #16a34a;
+    color: white;
+}
+.equals:hover {
+    background-color: #15803d;
+}
+.clear {
+    background-color: #dc2626;
+    color: white;
+}
+.clear:hover {
+    background-color: #b91c1c;
+}
